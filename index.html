@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>XSTORE | متجر إكس ستور — كل احتياجات البيت</title>
+<meta name="description" content="XSTORE متجر إلكتروني مصري: أدوات منزلية، إلكترونيات، أطفال، تجميل وعناية، مستلزمات طبية ورياضية وأكثر. الدفع عند الاستلام وشحن لكل محافظات مصر.">
+<link rel="canonical" href="https://hossam12124.github.io/xstore/">
+<meta name="theme-color" content="#0e2a47">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="XSTORE">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:url" content="https://hossam12124.github.io/xstore/">
+<meta property="og:title" content="XSTORE | متجر إكس ستور — كل احتياجات البيت">
+<meta property="og:description" content="أدوات منزلية، إلكترونيات، أطفال، تجميل وعناية ومستلزمات رياضية. الدفع عند الاستلام وشحن لكل محافظات مصر.">
+<meta property="og:image" content="https://hossam12124.github.io/xstore/og.jpg">
+<meta property="og:image:secure_url" content="https://hossam12124.github.io/xstore/og.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="XSTORE — متجر إكس ستور">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="XSTORE | متجر إكس ستور — كل احتياجات البيت">
+<meta name="twitter:description" content="أدوات منزلية، إلكترونيات، أطفال، تجميل وعناية ومستلزمات رياضية. الدفع عند الاستلام وشحن لكل محافظات مصر.">
+<meta name="twitter:image" content="https://hossam12124.github.io/xstore/og.jpg">
+
+<link rel="icon" href="assets/logo.png" type="image/png">
+<link rel="preload" href="assets/fonts/cairo-1.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<style>
+:root{
+  --navy:#0e2a47; --navy-2:#0a2038; --gold:#c9a227; --gold-soft:#e4c463;
+  --cream:#faf7f0; --ink:#1b2b3c; --muted:#5d6f80; --line:#e6dfd0;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0; background:var(--cream); color:var(--ink);
+  font-family:'Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-serif;
+  line-height:1.7; font-size:17px;
+}
+img{max-width:100%; display:block}
+a{color:inherit; text-decoration:none}
+.wrap{width:100%; max-width:1100px; margin:0 auto; padding:0 18px}
+.topbar{background:var(--navy-2); color:#f4efdf; font-size:13.5px; text-align:center; padding:7px 12px}
+.topbar span{color:var(--gold-soft)}
+header{background:#fff; border-bottom:1px solid var(--line); position:sticky; top:0; z-index:20}
+.hrow{display:flex; align-items:center; justify-content:space-between; gap:14px; padding:12px 0}
+.logo img{width:168px; height:auto}
+.btn{
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+  background:var(--gold); color:#20180a; font-weight:800;
+  padding:13px 26px; border-radius:999px; border:0; cursor:pointer;
+  font-family:inherit; font-size:17px; transition:transform .15s ease, background .15s ease;
+}
+.btn:hover{background:var(--gold-soft); transform:translateY(-1px)}
+.btn.small{padding:9px 18px; font-size:15px}
+.btn.ghost{background:transparent; color:#fff; border:1.5px solid rgba(255,255,255,.5)}
+.btn.ghost:hover{background:rgba(255,255,255,.1)}
+.hero{background:linear-gradient(160deg,#0e2a47 0%,#123a5f 60%,#0e2a47 100%); color:#fff; padding:44px 0 40px}
+.hero-grid{display:grid; gap:26px}
+.hero h1{font-size:31px; line-height:1.35; margin:0 0 12px; font-weight:800}
+.hero h1 em{font-style:normal; color:var(--gold-soft)}
+.hero p{margin:0 0 22px; color:#d8e2ec; font-size:16.5px; max-width:34em}
+.hero-actions{display:flex; flex-wrap:wrap; gap:12px; margin-bottom:26px}
+.trust{display:grid; grid-template-columns:1fr; gap:10px; border-top:1px solid rgba(255,255,255,.16); padding-top:18px}
+.trust div{display:flex; align-items:center; gap:9px; font-size:14.5px; color:#e8eef4}
+.dot{width:8px; height:8px; border-radius:50%; background:var(--gold); flex:none}
+.hero-strip{display:grid; grid-template-columns:repeat(3,1fr); gap:10px}
+.hero-strip img{width:100%; height:100%; object-fit:cover; border-radius:14px; background:#fff; aspect-ratio:1/1}
+section{padding:40px 0}
+h2{font-size:23px; margin:0 0 6px; font-weight:800; color:var(--navy)}
+.sub{margin:0 0 22px; color:var(--muted); font-size:15.5px}
+.cats{display:grid; grid-template-columns:repeat(2,1fr); gap:10px}
+.cat{
+  background:#fff; border:1px solid var(--line); border-radius:14px; padding:14px 12px;
+  display:flex; align-items:center; justify-content:space-between; gap:8px;
+  font-weight:700; font-size:15.5px; color:var(--navy); transition:border-color .15s ease, transform .15s ease;
+}
+.cat:hover{border-color:var(--gold); transform:translateY(-1px)}
+.cat small{color:var(--muted); font-weight:600; font-size:12.5px; white-space:nowrap}
+.prods{display:grid; grid-template-columns:repeat(2,1fr); gap:14px}
+.prod{background:#fff; border:1px solid var(--line); border-radius:16px; overflow:hidden; display:flex; flex-direction:column}
+.prod img{width:100%; aspect-ratio:1/1; object-fit:cover; background:#f3efe6}
+.prod .body{padding:11px 12px 14px; display:flex; flex-direction:column; gap:5px; flex:1}
+.prod .tag{font-size:12px; color:var(--gold); font-weight:700}
+.prod h3{font-size:14.5px; margin:0; font-weight:700; line-height:1.5; color:var(--ink)}
+.prod .price{margin-top:auto; font-weight:800; color:var(--navy); font-size:16px}
+.prod .price span{font-size:12.5px; color:var(--muted); font-weight:600}
+.band{background:var(--navy); color:#fff; border-radius:20px; padding:30px 22px; text-align:center}
+.band h2{color:#fff; font-size:22px; margin-bottom:8px}
+.band p{color:#d8e2ec; margin:0 auto 20px; max-width:32em; font-size:15.5px}
+.band .btn{font-size:18px; padding:15px 34px}
+footer{background:#fff; border-top:1px solid var(--line); padding:26px 0 34px; color:var(--muted); font-size:14px}
+.frow{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:14px}
+.frow img{width:120px}
+.flinks{display:flex; gap:18px}
+.flinks a:hover{color:var(--navy)}
+@media(min-width:720px){
+  body{font-size:17.5px}
+  .hero{padding:58px 0 52px}
+  .hero h1{font-size:40px}
+  .hero-grid{grid-template-columns:1.15fr .85fr; align-items:center; gap:40px}
+  .trust{grid-template-columns:1fr 1fr}
+  .cats{grid-template-columns:repeat(4,1fr)}
+  .prods{grid-template-columns:repeat(4,1fr)}
+  h2{font-size:27px}
+  .band{padding:44px 40px}
+  .band h2{font-size:28px}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">شحن لكل محافظات مصر <span>·</span> الدفع عند الاستلام متاح</div>
+
+<header>
+  <div class="wrap hrow">
+    <a class="logo" href="https://xstore-eg.rf.gd/" aria-label="XSTORE"><img src="assets/logo.png" alt="XSTORE" width="168" height="31"></a>
+    <a class="btn small" href="https://xstore-eg.rf.gd/">ادخل المتجر</a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>كل احتياجات البيت<br>في <em>متجر واحد</em></h1>
+      <p>أدوات منزلية، إلكترونيات، مستلزمات أطفال، تجميل وعناية، ورياضة وصحة — أكثر من 700 منتج مختار بعناية، بأسعار واضحة وتوصيل لكل محافظات مصر.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://xstore-eg.rf.gd/">ادخل المتجر</a>
+        <a class="btn ghost" href="https://wa.me/201208750049">اتكلم معنا واتساب</a>
+      </div>
+      <div class="trust">
+        <div><i class="dot"></i> الدفع عند الاستلام</div>
+        <div><i class="dot"></i> شحن لكل محافظات مصر</div>
+        <div><i class="dot"></i> أكثر من 700 منتج</div>
+        <div><i class="dot"></i> 8 أقسام رئيسية</div>
+      </div>
+    </div>
+    <div class="hero-strip">
+      <img src="assets/p2.webp" alt="أدوات منزلية" width="300" height="300" loading="eager">
+      <img src="assets/p3.webp" alt="إلكترونيات" width="300" height="300" loading="eager">
+      <img src="assets/p5.webp" alt="اكسسوارات" width="300" height="300" loading="eager">
+    </div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>الأقسام</h2>
+    <p class="sub">اختار القسم اللي محتاجه وابدأ من هناك.</p>
+    <div class="cats">
+      <a class="cat" href="https://xstore-eg.rf.gd/product-category/%d8%a3%d8%af%d9%88%d8%a7%d8%aa-%d9%85%d9%86%d8%b2%d9%84%d9%8a%d8%a9/">أدوات منزلية <small>169</small></a>
+      <a class="cat" href="https://xstore-eg.rf.gd/product-category/%d8%b7%d8%a8%d9%8a-%d9%88%d8%b1%d9%8a%d8%a7%d8%b6%d9%8a/">طبي ورياضي <small>89</small></a>
+      <a class="cat" href="https://xstore-eg.rf.gd/product-category/%d8%aa%d8%ac%d9%85%d9%8a%d9%84-%d9%88%d8%b9%d9%86%d8%a7%d9%8a%d8%a9/">تجميل وعناية <small>73</small></a>
+      <a class="cat" href="https://xstore-eg.rf.gd/product-category/%d8%a3%d8%b7%d9%81%d8%a7%d9%84/">أطفال <small>66</small></a>
+      <a class="cat" href="https://xstore-eg.rf.gd/product-category/%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a%d8%a7%d8%aa/">إلكترونيات <small>66</small></a>
+      <a class="cat" href="https://xstore-eg.rf.gd/product-category/%d8%a7%d9%83%d8%b3%d8%b3%d9%88%d8%a7%d8%b1%d8%a7%d8%aa/">اكسسوارات <small>57</small></a>
+      <a class="cat" href="https://xstore-eg.rf.gd/product-category/%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa/">سيارات <small>23</small></a>
+      <a class="cat" href="https://xstore-eg.rf.gd/product-category/%d9%87%d8%af%d8%a7%d9%8a%d8%a7/">هدايا <small>15</small></a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <h2>منتجات مختارة</h2>
+    <p class="sub">نماذج من الأقسام — باقي المنتجات كلها على المتجر.</p>
+    <div class="prods">
+      <a class="prod" href="https://xstore-eg.rf.gd/product/%d8%a8%d9%8a%d8%ac%d8%a7%d9%85%d8%a9-%d8%aa%d8%a7%d9%8a%d8%ac%d8%b1-%d8%a8%d8%ad%d9%85%d8%a7%d9%84%d8%a7%d8%aa-%d9%88%d9%81%d8%aa%d8%ad%d8%a7%d8%aa-%d8%ac%d8%a7%d9%86%d8%a8%d9%8a%d8%a9-%d8%a8%d8%a3/">
+        <img src="assets/p1.webp" alt="بيجامة تايجر بحمالات وفتحات جانبية" width="350" height="350" loading="lazy">
+        <div class="body"><span class="tag">بيجامات</span><h3>بيجامة تايجر بحمالات وفتحات جانبية – بيج سايز</h3><div class="price">510 <span>ج.م</span></div></div>
+      </a>
+      <a class="prod" href="https://xstore-eg.rf.gd/product/%d8%a7%d9%84%d9%85%d8%b3%d8%a7%d8%ad%d8%a9-%d8%a7%d9%84%d8%a7%d8%b9%d8%b5%d8%a7%d8%b1%d9%8a%d9%87-%d8%a7%d9%84%d9%85%d8%ab%d9%84%d8%ab%d9%87/">
+        <img src="assets/p2.webp" alt="المساحة الاعصاريه المثلثه" width="350" height="350" loading="lazy">
+        <div class="body"><span class="tag">أدوات منزلية</span><h3>المساحة الاعصاريه المثلثه</h3><div class="price">210 <span>ج.م</span></div></div>
+      </a>
+      <a class="prod" href="https://xstore-eg.rf.gd/product/%d8%b3%d9%85%d8%a7%d8%b9%d8%a9-buds-q-pro/">
+        <img src="assets/p3.webp" alt="سماعة Buds Q Pro" width="350" height="350" loading="lazy">
+        <div class="body"><span class="tag">إلكترونيات</span><h3>سماعة Buds Q Pro</h3><div class="price">280 <span>ج.م</span></div></div>
+      </a>
+      <a class="prod" href="https://xstore-eg.rf.gd/product/%d9%82%d8%a7%d8%b1%d8%a6-%d9%83%d8%b1%d9%88%d8%aa-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a/">
+        <img src="assets/p4.webp" alt="قارئ كروت إلكتروني" width="350" height="350" loading="lazy">
+        <div class="body"><span class="tag">أطفال</span><h3>قارئ كروت إلكتروني</h3><div class="price">325 <span>ج.م</span></div></div>
+      </a>
+      <a class="prod" href="https://xstore-eg.rf.gd/product/%d8%a3%d8%a8%d8%a7%d8%ac%d9%88%d8%b1%d8%a9-%d8%a7%d9%84%d9%86%d8%ac%d9%88%d9%85-star-master/">
+        <img src="assets/p5.webp" alt="أباجورة النجوم star master" width="350" height="350" loading="lazy">
+        <div class="body"><span class="tag">اكسسوارات</span><h3>أباجورة النجوم star master</h3><div class="price">240 <span>ج.م</span></div></div>
+      </a>
+      <a class="prod" href="https://xstore-eg.rf.gd/product/%d8%ad%d8%b2%d8%a7%d9%85-%d8%b6%d9%87%d8%b1-%d8%b7%d8%a8%d9%8a-%d8%a8%d9%85%d8%ba%d9%86%d8%a7%d8%b7%d9%8a%d8%b3/">
+        <img src="assets/p6.webp" alt="حزام ضهر طبي بمغناطيس" width="350" height="350" loading="lazy">
+        <div class="body"><span class="tag">طبي ورياضي</span><h3>حزام ضهر طبي بمغناطيس</h3><div class="price">215 <span>ج.م</span></div></div>
+      </a>
+      <a class="prod" href="https://xstore-eg.rf.gd/product/%d9%83%d8%b1%d9%8a%d8%b3%d8%aa%d8%a7%d9%84%d8%a9-%d8%a7%d8%b2%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%b4%d8%b9%d8%b1-%d8%a7%d9%84%d8%b3%d8%ad%d8%b1%d9%8a%d9%87/">
+        <img src="assets/p7.webp" alt="كريستالة ازالة الشعر السحرية" width="350" height="350" loading="lazy">
+        <div class="body"><span class="tag">تجميل وعناية</span><h3>كريستالة ازالة الشعر السحريه</h3><div class="price">145 <span>ج.م</span></div></div>
+      </a>
+      <a class="prod" href="https://xstore-eg.rf.gd/product/%d9%84%d9%88%d8%ac%d9%88-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d9%87-%d8%a7%d9%84%d9%85%d8%b6%d8%a6/">
+        <img src="assets/p8.webp" alt="لوجو السياره المضئ" width="350" height="350" loading="lazy">
+        <div class="body"><span class="tag">سيارات</span><h3>لوجو السياره المضئ</h3><div class="price">170 <span>ج.م</span></div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="band">
+      <h2>المتجر كامل مستنيك</h2>
+      <p>أكثر من 700 منتج في 8 أقسام، بأسماء وأسعار وصور واضحة. اختار، اطلب، وادفع عند الاستلام.</p>
+      <a class="btn" href="https://xstore-eg.rf.gd/">ادخل المتجر</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap frow">
+    <img src="assets/logo.png" alt="XSTORE" width="120" height="22">
+    <div class="flinks">
+      <a href="https://xstore-eg.rf.gd/">المتجر</a>
+      <a href="https://xstore-eg.rf.gd/shop/">كل المنتجات</a>
+      <a href="https://wa.me/201208750049">واتساب</a>
+    </div>
+    <div>© 2026 XSTORE — جميع الحقوق محفوظة</div>
+  </div>
+</footer>
+
+</body>
+</html>
